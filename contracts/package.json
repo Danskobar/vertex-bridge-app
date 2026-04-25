@@ -1,0 +1,10 @@
+{
+  "name": "contracts",
+  "version": "1.0.0",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^22.19.17",
+    "hardhat": "^3.4.1",
+    "typescript": "~5.8.0"
+  }
+}
